@@ -63,7 +63,7 @@
 
 ## 🚀 Featured projects | Projetos em destaque
 
-### 🎓 [Softlearn](https://github.com/matheus/softlearn)
+### 🎓 [Softlearn](https://github.com/Mtheusgs/Projeto_SoftLearn_ES)
 > Interactive and gamified platform for learning Software Engineering diagrams (UML, DFD, ERD).
 
 **EN** · Softlearn transforms the teaching of software modeling into a dynamic and engaging experience. It features content modules, an interactive sandbox lab, a gamification system with XP, levels, badges and rankings, plus a personal progress dashboard.
@@ -74,7 +74,7 @@
 
 ---
 
-### 🤖 [Web Data Extraction & Management](https://github.com/matheus/web-data-extraction)
+### 🤖 [Web Data Extraction & Management](https://github.com/Mtheusgs/Extracao-passagem-de-dados-entre-site)
 > Tampermonkey script to automate data collection and transfer between web systems.
 
 **EN** · Automates the workflow between a ticket management system (ITSM) and a document editor — extracting order data, queuing it, and exporting it to another web page. A practical solution built to eliminate repetitive manual work.
