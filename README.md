@@ -91,8 +91,8 @@
 
 <img width="100%" src="https://streak-stats.demolab.com?user=Mtheusgs&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=en" />
 
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mtheusgs&theme=tokyonight" />
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mtheusgs&theme=tokyonight" />
+<img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Mtheusgs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Mtheusgs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
