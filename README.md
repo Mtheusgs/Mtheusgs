@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1,8b5cf6&height=200&section=header&text=Matheus&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Front-end%20Developer%20in%20progress%20%F0%9F%9A%80&descAlignY=55&descSize=18" width="100%" />
+<!-- Typing SVG -->
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Matheus+%F0%9F%91%8B;Front-end+Developer;Vue.js+%7C+TypeScript+%7C+Tailwind;Open+to+Work+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <!-- Badges de status -->
 <p>
@@ -89,8 +89,10 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Mtheusgs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mtheusgs&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="100%" src="https://streak-stats.demolab.com?user=Mtheusgs&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=en" />
+
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mtheusgs&theme=tokyonight" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mtheusgs&theme=tokyonight" />
 
 </div>
 
@@ -98,13 +100,9 @@
 
 ## 📬 Let's connect | Vamos conversar
 
-<div align="center">
+**EN** · Feel free to reach out — always open to new opportunities and conversations.
+
+**PT** · Pode me chamar — estou sempre aberto a novas oportunidades e conversas.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mtheusgc/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusgarciasam@gmail.com)
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1,8b5cf6&height=100&section=footer" width="100%" />
-</div>
