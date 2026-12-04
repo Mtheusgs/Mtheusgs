@@ -1,108 +1,138 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:a78bfa&height=180&section=header&text=Matheus%20Garcia&fontColor=ffffff&fontSize=48&fontAlignY=35&animation=twinkling&desc=Full-stack%20developer%20%C2%B7%20Boa%20Vista%2C%20RR&descAlignY=55" />
+
 <div align="center">
 
-<!-- Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Matheus+%F0%9F%91%8B;Front-end+Developer;Vue.js+%7C+TypeScript+%7C+Tailwind;Open+to+Work+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Matheus+%F0%9F%91%8B;Full-stack+Developer;Vue+%7C+TypeScript+%7C+Laravel;Intern+%40+TJRR+%C2%B7+CS+%40+UFRR)](https://git.io/typing-svg)
 
-<!-- Badges de status -->
 <p>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Front--end-6366f1?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/UFRR-Ciência%20da%20Computação-8b5cf6?style=for-the-badge&logo=graduation-cap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Intern-TJRR-6366f1?style=for-the-badge&logo=scale&logoColor=white" />
+  <img src="https://img.shields.io/badge/CS-UFRR-8b5cf6?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Freelance-open-10b981?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 </div>
 
----
+## 👋 About me
 
-## 👋 About me | Sobre mim
+Computer Science student at **UFRR** (Boa Vista, Roraima 🇧🇷) and intern at the **Court of Justice of Roraima (TJRR)**.
+On the side I build full-stack software for real clients, mostly in healthcare: hospital billing audits, scheduling and medical websites, from the database to the deploy.
 
-**EN** · I'm a Computer Science student at UFRR, passionate about building interactive and well-crafted interfaces. My focus is on front-end development — turning ideas into real, functional, and engaging web experiences. I'm actively looking for my first formal front-end opportunity.
+I like software that solves an actual problem for actual people, and I care about the boring parts that keep it running: permissions, concurrency, backups, docs.
 
-**PT** · Sou estudante de Ciência da Computação na UFRR, apaixonado por construir interfaces interativas e bem elaboradas. Meu foco é desenvolvimento front-end — transformar ideias em experiências web reais, funcionais e envolventes. Estou buscando minha primeira oportunidade formal como desenvolvedor front-end.
+🥇 1st place at the TJRR internal technical competition.
 
----
+## 💼 Freelance work
 
-## 🎯 What I'm looking for | O que estou buscando
+Client projects. Source code is private, so there are no repository links.
 
-**EN** · A front-end developer role where I can contribute with Vue.js, TypeScript, and Tailwind CSS while continuing to grow alongside a strong team. I bring a mix of technical skills and hands-on IT support experience that shapes how I think about usability and problem-solving.
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| **Audify** | Medical bill auditing system: delivery → audit (with concurrency lock) → pending items → approval, plus role-based access, admin module and indicator dashboards | Laravel · Vue 3 · TypeScript · PostgreSQL | 🟢 In production |
+| **[Dr. César Penna](https://drcesarpenna.com.br)** | Medical practice website with reviews, built as a multi-tenant stack (one isolated Docker stack per doctor behind Caddy) | React · TypeScript · Laravel · PostgreSQL · Redis · Docker | 🟢 Live |
+| **Hospital scheduling platform** | Patient site, call-center panel and mobile app over a single API, with slot locking and request queue | Laravel · Vue 3 · React Native (Expo) · PostgreSQL · Redis | 🟡 In development |
+| **Revenue cycle** | Hospital pre-billing system running on the local network, with Node and PHP servers sharing the same database | Node.js · PHP · SQLite | 🟡 In development |
 
-**PT** · Uma vaga como desenvolvedor front-end onde eu possa contribuir com Vue.js, TypeScript e Tailwind CSS enquanto cresço ao lado de um time forte. Trago uma combinação de habilidades técnicas e experiência prática em suporte de TI que molda minha visão sobre usabilidade e resolução de problemas.
+## 🚀 Open-source projects
 
----
+| Project | Description | Stack |
+|---|---|---|
+| [passagens](https://github.com/Mtheusgs/passagens) ([live](https://passagens-phi.vercel.app)) | PWA that tracks Google Flights prices and sends a push notification when they drop | GitHub Actions · Vercel · Web Push |
+| [IHM_Tutorial](https://github.com/Mtheusgs/IHM_Tutorial) | Academic platform of visual technical tutorials for Human-Computer Interaction | React · TypeScript · PostgreSQL · Docker |
+| [senninhas-driving](https://github.com/Mtheusgs/senninhas-driving) | 2D hill-climb style F1 game, final project for Computer Graphics | Unity · C# |
+| [Softlearn](https://github.com/Mtheusgs/Projeto_SoftLearn_ES) | Gamified platform to learn UML, DFD and ERD diagrams | Laravel · Blade |
+| [Data extraction](https://github.com/Mtheusgs/Extracao-passagem-de-dados-entre-site) | Tampermonkey script that moves data from an ITSM ticket system into a document editor | JavaScript |
+| [Selection Sort study](https://github.com/Mtheusgs/MatheusGarcia_LuccasVieira_ws_AA_RR_2026) | Selection Sort vs. optimized Quick Sort under different data volumes | Python |
 
-## 🎓 Formation | Formação
-
-- 🏛️ **Computer Science** — Universidade Federal de Roraima (UFRR) · *in progress*
-- 🥇 **1st place** at the TJ-RR internal competition — standing out among peers in a technical challenge
-
----
+📚 Full catalog of every repository: [CATALOG.md](CATALOG.md)
 
 ## 🛠️ Tech stack
 
 <div align="center">
 
-**Front-end**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Back-end & Tools**
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
----
+## 🕹️ Arcade
 
-## 🚀 Featured projects | Projetos em destaque
-
-### 🎓 [Softlearn](https://github.com/Mtheusgs/Projeto_SoftLearn_ES)
-> Interactive and gamified platform for learning Software Engineering diagrams (UML, DFD, ERD).
-
-**EN** · Softlearn transforms the teaching of software modeling into a dynamic and engaging experience. It features content modules, an interactive sandbox lab, a gamification system with XP, levels, badges and rankings, plus a personal progress dashboard.
-
-**PT** · O Softlearn transforma o ensino de modelagem de software em uma experiência dinâmica e envolvente. Conta com módulos de conteúdo, laboratório interativo (sandbox), sistema de gamificação com XP, níveis, emblemas e rankings, além de painel de progresso pessoal.
-
-`Vue.js` `Gamification` `UML` `DFD` `ERD`
-
----
-
-### 🤖 [Web Data Extraction & Management](https://github.com/Mtheusgs/Extracao-passagem-de-dados-entre-site)
-> Tampermonkey script to automate data collection and transfer between web systems.
-
-**EN** · Automates the workflow between a ticket management system (ITSM) and a document editor — extracting order data, queuing it, and exporting it to another web page. A practical solution built to eliminate repetitive manual work.
-
-**PT** · Automatiza o fluxo de trabalho entre um sistema de gestão de tickets (ITSM) e um editor de documentos — extraindo dados de pedidos, enfileirando-os e exportando-os para outra página. Uma solução prática criada para eliminar trabalho manual repetitivo.
-
-`JavaScript` `Tampermonkey` `Automation` `DOM Manipulation`
-
----
-
-## 📊 GitHub stats
+My contributions, played as arcade games. They are regenerated every day.
 
 <div align="center">
 
-<img width="100%" src="https://streak-stats.demolab.com?user=Mtheusgs&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&locale=en" />
+**👻 Pac-Man**
 
-<img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Mtheusgs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Mtheusgs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/pacman-contribution-graph.svg">
+</picture>
+
+**🐍 Snake**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/snake.svg">
+</picture>
 
 </div>
 
----
+<details>
+<summary><b>🎮 Insert coin: more games</b></summary>
+<br>
 
-## 📬 Let's connect | Vamos conversar
+<div align="center">
 
-**EN** · Feel free to reach out — always open to new opportunities and conversations.
+**🚀 Galaga**
 
-**PT** · Pode me chamar — estou sempre aberto a novas oportunidades e conversas.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/galaga-contribution-graph-dark.svg">
+  <img alt="Galaga shooting my contribution graph" src="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/galaga-contribution-graph.svg">
+</picture>
+
+**🧱 Breakout**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/breakout-contribution-graph-dark.svg">
+  <img alt="Breakout breaking my contribution graph" src="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/breakout-contribution-graph.svg">
+</picture>
+
+**💣 Bomberman**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/bomberman-contribution-graph-dark.svg">
+  <img alt="Bomberman blasting my contribution graph" src="https://raw.githubusercontent.com/Mtheusgs/Mtheusgs/output/bomberman-contribution-graph.svg">
+</picture>
+
+</div>
+</details>
+
+## 🔥 Streak
+
+<div align="center">
+<img width="100%" src="https://streak-stats.demolab.com?user=Mtheusgs&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+</div>
+
+## 📬 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mtheusgc/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusgarciasam@gmail.com)
+
+<sub>🇧🇷 Falo português e inglês. Fique à vontade para me chamar em qualquer um dos dois.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,100:6366f1&height=120&section=footer&animation=twinkling" />
