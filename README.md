@@ -19,7 +19,7 @@ On the side I build full-stack software for real clients, mostly in healthcare: 
 
 I like software that solves an actual problem for actual people, and I care about the boring parts that keep it running: permissions, concurrency, backups, docs.
 
-🥇 1st place at the TJRR internal technical competition.
+🥇 Ranked 1st in the TJRR internship selection process.
 
 ## 💼 Freelance work
 
