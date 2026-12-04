@@ -7,14 +7,14 @@ Back to [profile](README.md).
 
 ## 💼 Freelance (private)
 
-Client work. The source code is private, so the projects are listed by name only.
+Client work. The source code is private. Audify and Revenue Cycle are part of [Velt One](https://veltone.com.br/#sistemas) by Velt Systems.
 
 | Project | Description | Stack | Status |
 |---|---|---|---|
-| Audify | Medical bill auditing: delivery, audit with concurrency lock, pending items, approval, roles, admin, dashboards | Laravel · Vue 3 · TypeScript · PostgreSQL | 🟢 Production |
+| [Audify](https://veltone.com.br/#sistemas) | Medical bill auditing: delivery, audit with concurrency lock, pending items, approval, roles, admin, dashboards | Laravel · Vue 3 · TypeScript · PostgreSQL | 🟢 Production |
 | [Dr. César Penna website](https://drcesarpenna.com.br) | Medical practice website on a multi-tenant Docker stack behind Caddy | React · Laravel · PostgreSQL · Redis · Docker | 🟢 Live |
 | Hospital scheduling platform | Patient site, call-center panel and mobile app over one API | Laravel · Vue 3 · Expo · PostgreSQL · Redis | 🟡 In development |
-| Revenue cycle | Hospital pre-billing system on the local network | Node.js · PHP · SQLite | 🟡 In development |
+| [Revenue Cycle](https://veltone.com.br/#sistemas) | Hospital bill flow from reception to the insurer: regulation, billing, TISS batches, denials | Node.js · PHP · SQLite | 🟡 In development |
 
 ## 🌐 Web apps & sites
 
@@ -69,4 +69,4 @@ Client work. The source code is private, so the projects are listed by name only
 
 | Repository | Description |
 |---|---|
-| [coucou](https://github.com/Mtheusgs/coucou) 🍴 | Fork of Louis-CFM/coucou, where I contribute fixes (GNOME/X11 support) |
+| [coucou](https://github.com/Mtheusgs/coucou) 🍴 | Fork of [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) (⭐ 7.5k), where I have 5 merged PRs |

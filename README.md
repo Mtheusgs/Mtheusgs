@@ -23,14 +23,22 @@ I like software that solves an actual problem for actual people, and I care abou
 
 ## 💼 Freelance work
 
-Client projects. Source code is private, so there are no repository links.
+Client projects. The source code is private. Audify and Revenue Cycle are part of [Velt One](https://veltone.com.br/#sistemas), the hospital systems suite by Velt Systems.
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| **Audify** | Medical bill auditing system: delivery → audit (with concurrency lock) → pending items → approval, plus role-based access, admin module and indicator dashboards | Laravel · Vue 3 · TypeScript · PostgreSQL | 🟢 In production |
+| **[Audify](https://veltone.com.br/#sistemas)** | Medical bill auditing system: delivery → audit (with concurrency lock) → pending items → approval, plus role-based access, admin module and indicator dashboards | Laravel · Vue 3 · TypeScript · PostgreSQL | 🟢 In production |
 | **[Dr. César Penna](https://drcesarpenna.com.br)** | Medical practice website with reviews, built as a multi-tenant stack (one isolated Docker stack per doctor behind Caddy) | React · TypeScript · Laravel · PostgreSQL · Redis · Docker | 🟢 Live |
 | **Hospital scheduling platform** | Patient site, call-center panel and mobile app over a single API, with slot locking and request queue | Laravel · Vue 3 · React Native (Expo) · PostgreSQL · Redis | 🟡 In development |
-| **Revenue cycle** | Hospital pre-billing system running on the local network, with Node and PHP servers sharing the same database | Node.js · PHP · SQLite | 🟡 In development |
+| **[Revenue Cycle](https://veltone.com.br/#sistemas)** | Follows each hospital bill from patient arrival to the insurer: reception, regulation, billing, TISS batches and denials, with every hand-off tracked | Node.js · PHP · SQLite | 🟡 In development |
+
+## 🤝 Open-source contributions
+
+| Project | What I did |
+|---|---|
+| [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) ⭐ 7.5k | 5 merged PRs: island animation and clock fixes ([#1283](https://github.com/Louis-CFM/coucou/pull/1283), [#1284](https://github.com/Louis-CFM/coucou/pull/1284), [#1286](https://github.com/Louis-CFM/coucou/pull/1286)) and Linux build docs ([#1287](https://github.com/Louis-CFM/coucou/pull/1287), [#1288](https://github.com/Louis-CFM/coucou/pull/1288)) |
+| [AnderssonSilvaP/Projeto_SoftLearn_ES](https://github.com/AnderssonSilvaP/Projeto_SoftLearn_ES) | Team project: gamified platform to learn UML, DFD and ERD |
+| [Luccas-H/FP_DCC606_Tema_6_RR_2026](https://github.com/Luccas-H/FP_DCC606_Tema_6_RR_2026) | Complex network mining: s-clique detection with greedy and GRASP heuristics on Twitter and DIMACS graphs |
 
 ## 🚀 Open-source projects
 
