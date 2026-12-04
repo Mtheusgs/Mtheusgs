@@ -25,17 +25,16 @@ Client work. The source code is private. Audify and Revenue Cycle are part of [V
 | [Projeto_SoftLearn_ES](https://github.com/Mtheusgs/Projeto_SoftLearn_ES) 🍴 | Gamified platform to learn UML, DFD and ERD (team project) | Laravel · Blade | 2025 |
 | [Softlearn](https://github.com/Mtheusgs/Softlearn) [🔗](https://softlearn-olive.vercel.app) | First landing page prototype of Softlearn | HTML · CSS | 2025 |
 | [Portfolio-web](https://github.com/Mtheusgs/Portfolio-web) | Personal portfolio page | HTML · CSS | 2025 |
-| [sistema-estoque](https://github.com/Mtheusgs/sistema-estoque) | Inventory system with users, products and cart | Python · HTML | 2025 |
+| [sistema-estoque](https://github.com/Mtheusgs/sistema-estoque) | Inventory system with users, products and cart | Python · Flask · SQLite | 2025 |
 | [Desafio-primeiro-portfolio](https://github.com/Mtheusgs/Desafio-primeiro-portfolio) | First portfolio, course challenge | HTML · CSS | 2024 |
-| [conversor-numerico](https://github.com/Mtheusgs/conversor-numerico) [🔗](https://conversor-n-merico.vercel.app) | Number base converter | HTML · CSS · JavaScript | 2024 |
-| [site_criptografia_de_texto](https://github.com/Mtheusgs/site_criptografia_de_texto) [🔗](https://decodificador-black.vercel.app) | Text encrypter/decrypter (Alura challenge) | HTML · CSS · JavaScript | 2024 |
-| [jogo-do-numero-secreto](https://github.com/Mtheusgs/jogo-do-numero-secreto) [🔗](https://jogo-beta-fawn.vercel.app) | Guess-the-number game (Alura course) | HTML · CSS · JavaScript | 2024 |
+| [conversor-numerico](https://github.com/Mtheusgs/conversor-numerico) [🔗](https://conversor-n-merico.vercel.app) | Decimal ↔ binary converter | HTML · CSS · JavaScript | 2024 |
+| [site_criptografia_de_texto](https://github.com/Mtheusgs/site_criptografia_de_texto) [🔗](https://decodificador-black.vercel.app) | Text encrypter/decrypter | HTML · CSS · JavaScript | 2024 |
+| [jogo-do-numero-secreto](https://github.com/Mtheusgs/jogo-do-numero-secreto) [🔗](https://jogo-beta-fawn.vercel.app) | Guess-the-number game with spoken hints | HTML · CSS · JavaScript | 2024 |
 
 ## 🤖 Automation
 
 | Repository | Description | Stack | Year |
 |---|---|---|---|
-| [Automation_uiPath_TJRR](https://github.com/Mtheusgs/Automation_uiPath_TJRR) | RPA flows for SEI at TJRR, plus a Tampermonkey report button | UiPath · JavaScript | 2025 |
 | [Extracao-passagem-de-dados-entre-site](https://github.com/Mtheusgs/Extracao-passagem-de-dados-entre-site) | Moves order data from an ITSM ticket system into a document editor | JavaScript · Tampermonkey | 2025 |
 
 ## 🎮 Games
@@ -59,8 +58,8 @@ Client work. The source code is private. Audify and Revenue Cycle are part of [V
 | [JS](https://github.com/Mtheusgs/JS) | JavaScript fundamentals exercises | JavaScript | 2025 |
 | [Estrutura-de-dados-Exercicios](https://github.com/Mtheusgs/Estrutura-de-dados-Exercicios) | Data structures exercises | C | 2024 |
 | [Sistema-Bancario-POO](https://github.com/Mtheusgs/Sistema-Bancario-POO) | Bank account system, OOP practice | Python | 2024 |
-| [Venda-de-imovel-Classes-POO](https://github.com/Mtheusgs/Venda-de-imovel-Classes-POO) | Real estate catalog with clients and brokers, OOP practice | Python | 2024 |
-| [POO-IMOVEIS](https://github.com/Mtheusgs/POO-IMOVEIS) | Earlier copy of the real estate OOP project | Python | 2024 |
+| [Venda-de-imovel-Classes-POO](https://github.com/Mtheusgs/Venda-de-imovel-Classes-POO) | Real estate catalog with clients and brokers, OOP practice (archived) | Python | 2024 |
+| [POO-IMOVEIS](https://github.com/Mtheusgs/POO-IMOVEIS) | Group version of the real estate OOP project | Python | 2024 |
 | [Lista-programacao-estruturada](https://github.com/Mtheusgs/Lista-programacao-estruturada) | Structured programming exercise list | C | 2024 |
 | [Algoritmos_python_treino](https://github.com/Mtheusgs/Algoritmos_python_treino) | Practice: bingo, Caesar cipher, LCM/GCD, mRNA, test grader and more | Python | 2023 |
 | [OBPP23](https://github.com/Mtheusgs/OBPP23) | Learning Git at OBPP 2023 | Markdown | 2023 |
